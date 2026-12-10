@@ -1,0 +1,3 @@
+data/
+results/raw/*.tmp
+__pycache__/

@@ -1,0 +1,10 @@
+faster-whisper==1.2.1
+jiwer
+soundfile
+scipy
+numpy
+pandas
+matplotlib
+noisereduce
+huggingface_hub
+pyarrow
